@@ -16,14 +16,14 @@ If a face is recognized, a signal is sent via WiFi to an ESP32 to open the door.
 # Features
 - Real-time video streaming from ESP32-CAM
 - Face recognition using Python
-- Automatic door control via servo
+- Automatic door control via servo  
 - LCD displays system status
 - Visual & sound feedback (LED, buzzer)
 
 # Project Structure
-- `Cam.C++`   : ESP32-CAM source code
-- `Door.C++` : ESP32 door controller
-- `Door.py`  : Python face recognition program
+- `esp32_cam.ino`        : ESP32-CAM source code
+- `esp32_door.ino`       : ESP32 door controller
+- `face_recognition.py`  : Python face recognition program
 
 ## 🎯 Purpose
 Academic IoT & Computer Vision project for internship and portfolio.
